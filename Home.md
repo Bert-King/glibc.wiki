@@ -7,3 +7,7 @@ Welcome to the glibc wiki!
 
 [The GNU C Library (glibc) 官方网站](https://www.gnu.org/software/libc/)
 
+The source code is so beautiful!!!
+
+---
+
